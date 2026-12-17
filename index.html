@@ -34,10 +34,12 @@
     <!-- CABEÇALHO / HERO (H1 OTIMIZADO PARA BUSCAS) -->
     <header class="hero">
         <div class="container hero-grid">
-            <div class="hero-text">
+            <div class="hero-text hero-top">
                 <h1><span>O App Completo para Sua Preparação como Agente Comercial dos Correios</span></h1>
-
+                <p class="hero-subtitle">Transforme seu celular em uma plataforma completa de estudo e comece
+                    <span class="hl-free">grátis</span> pelo Módulo 1 de Língua Portuguesa I.</p>
             </div>
+
             <div class="hero-banner">
                 <picture>
                     <source media="(max-width: 480px)" srcset="img/banner-mobile.jpg" width="768" height="375">
@@ -47,22 +49,20 @@
                 </picture>
             </div>
 
-            <div class="hero-stats" role="list" aria-label="Números do aplicativo">
-                <div class="stat" role="listitem"><strong>1.400</strong><span>questões comentadas</span></div>
-                <div class="stat" role="listitem"><strong>28</strong><span>disciplinas</span></div>
-                <div class="stat" role="listitem"><strong>140</strong><span>módulos de estudo</span></div>
-                <div class="stat" role="listitem"><strong>100%</strong><span>offline</span></div>
-            </div>
-
-            <div class="hero-text">
-                <p>Transforme seu celular em uma plataforma completa de preparação para o cargo de Atendente Comercial
-                    dos Correios.</p>
-                <p>Comece <span class="hl-free">grátis</span> pelo Módulo 1 de Língua Portuguesa I antes de decidir
-                    comprar.</p>
+            <div class="hero-bottom">
+                <!-- Hierarquia: primário = baixar grátis (sólido) · secundário = ver planos (contorno) -->
                 <div class="hero-cta">
-                    <a href="#precos" class="btn-cta">Planos Mensal, Anual e Vitalício</a>
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
+                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios"
+                        target="_blank" rel="noopener" class="btn-cta btn-primary">Baixar grátis na Google Play</a>
+                    <a href="#precos" class="btn-cta btn-secondary">Ver planos (Mensal, Anual e Vitalício)</a>
+                </div>
+
+                <!-- Prova numérica (escaneável) -->
+                <div class="hero-stats" role="list" aria-label="Números do aplicativo">
+                    <div class="stat" role="listitem"><strong>1.400</strong><span>questões comentadas</span></div>
+                    <div class="stat" role="listitem"><strong>28</strong><span>disciplinas</span></div>
+                    <div class="stat" role="listitem"><strong>140</strong><span>módulos de estudo</span></div>
+                    <div class="stat" role="listitem"><strong>100%</strong><span>offline</span></div>
                 </div>
             </div>
         </div>
@@ -97,10 +97,6 @@
                     </article>
                 </div>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -111,10 +107,13 @@
                 <p class="section-subtitle">28 disciplinas · 140 módulos · 1.400 questões abordadas — a mesma
                     grade da tela <strong>Conteúdo do app</strong>, com os cinco módulos de cada disciplina.</p>
 
-                <h3 class="grupo-titulo">Língua Portuguesa
-                    <span class="grupo-resumo">6 disciplinas · 30 módulos · 300 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion" open>
+                    <summary>
+                        <span>Língua Portuguesa</span>
+                        <small>6 disciplinas · 30 módulos · 300 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Língua Portuguesa I (Interpretação e Gêneros)</h4>
                         <ol class="modulos-lista">
@@ -176,11 +175,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Matemática, Raciocínio Lógico e Informática
-                    <span class="grupo-resumo">13 disciplinas · 65 módulos · 650 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Matemática, Raciocínio Lógico e Informática</span>
+                        <small>13 disciplinas · 65 módulos · 650 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Matemática I (Aritmética, proporções e equações)</h4>
                         <ol class="modulos-lista">
@@ -312,11 +316,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Conhecimentos dos Correios e Atendimento e Vendas
-                    <span class="grupo-resumo">7 disciplinas · 35 módulos · 350 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Conhecimentos dos Correios e Atendimento e Vendas</span>
+                        <small>7 disciplinas · 35 módulos · 350 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Conhecimentos dos Correios I (Instituição, lei postal e expedição)</h4>
                         <ol class="modulos-lista">
@@ -388,11 +397,16 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <h3 class="grupo-titulo">Conhecimentos Gerais e Ética
-                    <span class="grupo-resumo">2 disciplinas · 10 módulos · 100 questões</span>
-                </h3>
-                <div class="features-grid">
+                <details class="disc-accordion">
+                    <summary>
+                        <span>Conhecimentos Gerais e Ética</span>
+                        <small>2 disciplinas · 10 módulos · 100 questões</small>
+                    </summary>
+                    <div class="features-grid disc-grid">
+<div class="features-grid">
                     <article class="feature-card">
                         <h4>Conhecimentos Gerais (Cidadania, política, meio ambiente e geopolítica)</h4>
                         <ol class="modulos-lista">
@@ -414,11 +428,9 @@
                         </ol>
                     </article>
                 </div>
+                    </div>
+                </details>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -466,10 +478,6 @@
                 </div>
                 <p class="section-subtitle"><strong>Menos tempo procurando. Mais tempo praticando.</strong>
                     São 1.400 questões comentadas em 28 disciplinas e 140 módulos, direto no celular.</p>
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -501,10 +509,6 @@
                     </article>
                 </div>
 
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
-                </div>
             </div>
         </section>
 
@@ -585,6 +589,7 @@
                             <li>Receba explicações imediatamente</li>
                             <li>Acesso vitalício ao app</li>
                             <li>Sem cobranças recorrentes</li>
+                            <li><strong>Pague uma única vez — equivale a menos de 4 meses do plano mensal</strong></li>
                         </ul>
 
                     </article>
@@ -671,10 +676,6 @@
                             <small>video/video_promo.mp4</small>
                         </div>
                     </div>
-                </div>
-                <div class="cta-buttons">
-                    <a href="https://play.google.com/store/apps/details?id=br.com.sdiascode.correios" target="_blank" rel="noopener"
-                        class="btn-cta">Baixar grátis na Google Play</a>
                 </div>
             </div>
         </section>
